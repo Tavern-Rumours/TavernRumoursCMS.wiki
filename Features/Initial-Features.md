@@ -19,5 +19,10 @@ The goal is to come up with a mvp first and build from there while keeping futur
 - Categories can have one or more articles
 
 **Real Time Editing and Versioning**
-- Capable of handling autosave every minute
+- Capable of handling autosave every minute by 100 concurrent users
 - Version control up to 5 versions per article
+
+**Community**
+- A user can follow one or more projects
+- Any user can view/read public content
+- Draft and private content can only be viewed/read by the project owner
