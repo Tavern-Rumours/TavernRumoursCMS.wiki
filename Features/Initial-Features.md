@@ -26,3 +26,5 @@ The goal is to come up with a mvp first and build from there while keeping futur
 - A user can follow one or more projects
 - Any user can view/read public content
 - Draft and private content can only be viewed/read by the project owner
+- A user can like any article or category
+- A user can leave a comment on any article or category
