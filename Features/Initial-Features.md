@@ -17,3 +17,7 @@ The goal is to come up with a mvp first and build from there while keeping futur
 **Organisation**
 - Projects can have one or more categories
 - Categories can have one or more articles
+
+**Real Time Editing and Versioning**
+- Capable of handling autosave every minute
+- Version control up to 5 versions per article
