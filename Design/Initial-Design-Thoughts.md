@@ -33,7 +33,7 @@ flowchart TB
     **Message Queue**
     `"])
     management["`
-    **Project Management Service**
+    **Management Service**
     _CRUD Operations_
     `"]
     content["`
