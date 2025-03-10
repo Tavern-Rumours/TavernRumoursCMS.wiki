@@ -2,7 +2,6 @@ For the current set of features, I've concocted this entity relationship diagram
 
 ```mermaid
 erDiagram
-    erDiagram
     USER {
         id uuid PK, UK
         username String UK
