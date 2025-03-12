@@ -12,11 +12,12 @@ erDiagram
         title String
         isPublic Boolean
         isDraft Boolean
+        author uuid FK
         creationDate TimeStamp
         updateDate TimeStamp
         type Int
     }
-    AUTHOR {
+    CO_AUTHOR {
         project_id uuid PK, FK
         user_id uuid PK, FK
     }

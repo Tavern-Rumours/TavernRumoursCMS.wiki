@@ -23,8 +23,8 @@ The goal is to come up with a mvp first and build from there while keeping futur
 - Version control up to 5 versions per article
 
 **Community**
-- A user can follow one or more projects
+- A logged in user can follow one or more projects
 - Any user can view/read public content
 - Draft and private content can only be viewed/read by the project owner
-- A user can like any article or category
-- A user can leave a comment on any article or category
+- A logged in user can like any article or category
+- A logged in user can leave a comment on any article or category
