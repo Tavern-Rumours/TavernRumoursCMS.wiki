@@ -38,8 +38,8 @@ erDiagram
         article_id uuid PK, FK
     }
 
-    USER ||--o{ AUTHOR: ""
-    CONTENT ||--o{ AUTHOR: ""
+    USER ||--o{ CO_AUTHOR: ""
+    CONTENT ||--o{ CO_AUTHOR: ""
 
     USER ||--o{ FOLLOW: ""
     CONTENT ||--o{ FOLLOW: ""
