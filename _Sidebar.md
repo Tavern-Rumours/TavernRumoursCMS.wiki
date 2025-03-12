@@ -2,7 +2,7 @@
 ## :bust_in_silhouette: Features
 [Initial Features](https://github.com/Tavern-Rumours/TavernRumoursCMS/wiki/Initial-Features)
 
-[Future Features](https://github.com/Tavern-Rumours/TavernRumoursCMS/wiki/Initial-Features)
+[Future Features](https://github.com/Tavern-Rumours/TavernRumoursCMS/wiki/Future-Features)
 ## :construction: Design
 [Initial Design Thoughts](https://github.com/Tavern-Rumours/TavernRumoursCMS/wiki/Initial-Design-Thoughts)
 
