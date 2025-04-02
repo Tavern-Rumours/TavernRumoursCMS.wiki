@@ -9,12 +9,14 @@ erDiagram
     }
     CONTENT {
         id uuid PK, UK
-        title String
-        isPublic Boolean
-        isDraft Boolean
         author uuid FK
-        creationDate TimeStamp
-        updateDate TimeStamp
+        project_id uuid FK
+        category_id uuid FK
+        title String
+        is_public Boolean
+        is_draft Boolean
+        creation_date TimeStamp
+        update_date TimeStamp
         type Int
     }
     CO_AUTHOR {
@@ -24,14 +26,6 @@ erDiagram
     FOLLOW {
         project_id uuid PK, FK
         user_id uuid PK, FK
-    }
-    PROJECT_CATEGORIES {
-        project_id uuid PK, FK
-        category_id uuid PK, FK
-    }
-    CATEGORY_ARTICLES {
-        category_id uuid PK, FK
-        article_id uuid PK, FK
     }
     LIKES {
         user_id uuid PK, FK
